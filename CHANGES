@@ -5,6 +5,12 @@ refer to the README.txt file for additional information on installing the
 Distribution and to be informed about important information on distribution 
 lay-out.
 
+Changes from 1.148 to 1.149
+---------------------------
+(7 December 2026)
+
+* Added RPDNC namespaces aligned with GEANT TCS and TENET CPS v2.3 (EU,ZA)
+
 Changes from 1.147 to 1.148
 ---------------------------
 (13 November 2026)

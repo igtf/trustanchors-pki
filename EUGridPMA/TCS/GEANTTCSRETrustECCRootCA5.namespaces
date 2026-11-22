@@ -14,3 +14,5 @@ TO Issuer "/C=NL/O=GEANT Vereniging/CN=Research and Education Trust ECC Root CA 
 TO Issuer "/C=NL/O=GEANT Vereniging/CN=GEANT TCS Authentication ECC CA 5" \
   PERMIT Subject "/DC=org/DC=terena/DC=tcs/.*"
 
+TO Issuer "/C=NL/O=GEANT Vereniging/CN=GEANT TCS Authentication ECC CA 5" \
+  PERMIT Subject "/DC=za/DC=net/DC=uni/DC=vuma/.*"

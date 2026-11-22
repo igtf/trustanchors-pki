@@ -9,3 +9,6 @@
 TO Issuer "/C=GR/O=Hellenic Academic and Research Institutions CA/CN=GEANT TLS RSA 1" \
   PERMIT Subject "/DC=org/DC=terena/DC=tcs/.*"
 
+TO Issuer "/C=GR/O=Hellenic Academic and Research Institutions CA/CN=GEANT TLS RSA 1" \
+  PERMIT Subject "/DC=za/DC=net/DC=uni/DC=vuma/.*"
+
