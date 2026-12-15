@@ -1,0 +1,13 @@
+##############################################################################
+#NAMESPACES-VERSION: 1.0
+#
+# @(#)ASGCCA-Mercury-G2.signing_policy.namespaces
+# CA alias    : ASGCCA-2007
+#    subord_of: 
+#    subjectDN: /C=TW/O=AS/CN=Academia Sinica Grid Computing CA Mercury G2
+#    hash     : ASGCCA-Mercury-G2.signing_policy
+#    (generated automatically from ASGCCA-Mercury-G2.signing_policy)
+#
+TO Issuer "/C=TW/O=AS/CN=Academia Sinica Grid Computing CA Mercury G2" \
+  PERMIT Subject "/C=TW/.*"
+
