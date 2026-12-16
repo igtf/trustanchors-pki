@@ -1,6 +1,6 @@
 # @(#)ASGCCA 2026 - /C=TW/O=AS/CN=Academia Sinica Grid Computing CA Mercury G2
 alias = ASGCCA-Mercury-G2
-crl_url = file:///dev/null
+crl_url = http://ca.grid.sinica.edu.tw/ca/crl/ASGCCA-G2.crl
 email = ca@lists.grid.sinica.edu.tw
 status = accredited:classic
 url = http://ca.grid.sinica.edu.tw/
